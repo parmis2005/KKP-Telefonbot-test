@@ -6,7 +6,7 @@ import { parseEnv } from '../src/config/env.js';
 
 const createTestEnv = () =>
   parseEnv({
-    PORT: '3000',
+    PORT: '3001',
     NODE_ENV: 'test',
     TEST_MODE: 'true',
     PUBLIC_URL: 'https://example.test'

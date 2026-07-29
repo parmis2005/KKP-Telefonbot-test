@@ -7,7 +7,7 @@ import { parseEnv } from '../src/config/env.js';
 describe('GET /health', () => {
   it('returns health information', async () => {
     const env = parseEnv({
-      PORT: '3000',
+      PORT: '3001',
       NODE_ENV: 'test',
       TEST_MODE: 'true'
     });

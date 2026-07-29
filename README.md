@@ -39,7 +39,7 @@ cp .env.example .env
 Empfohlene Demo-Konfiguration:
 
 ```env
-PORT=3000
+PORT=3001
 NODE_ENV=development
 TEST_MODE=true
 
@@ -67,14 +67,14 @@ Wichtig:
 npm run dev
 ```
 
-Der Entwicklungsserver läuft standardmäßig auf Port `3000`.
+Der Entwicklungsserver läuft standardmäßig auf Port `3001`.
 
 ## 5. Health-Route testen
 
 Im Browser oder Terminal:
 
 ```bash
-curl http://localhost:3000/health
+curl http://localhost:3001/health
 ```
 
 Beispielantwort:
@@ -92,7 +92,7 @@ Beispielantwort:
 ### Eingehenden Anruf simulieren
 
 ```bash
-curl -X POST http://localhost:3000/twilio/incoming-call
+curl -X POST http://localhost:3001/twilio/incoming-call
 ```
 
 Die Route liefert TwiML mit deutscher Begrüßung und einem vorbereiteten WebSocket-Stream zurück.
@@ -100,7 +100,7 @@ Die Route liefert TwiML mit deutscher Begrüßung und einem vorbereiteten WebSoc
 ### Ausgehenden Anruf im Testmodus simulieren
 
 ```bash
-curl -X POST http://localhost:3000/twilio/outbound-call \
+curl -X POST http://localhost:3001/twilio/outbound-call \
   -H "Content-Type: application/json" \
   -d '{
     "phoneNumber": "+491234567890",

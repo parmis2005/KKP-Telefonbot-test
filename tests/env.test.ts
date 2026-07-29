@@ -5,12 +5,12 @@ import { parseEnv } from '../src/config/env.js';
 describe('environment validation', () => {
   it('accepts the demo defaults', () => {
     const env = parseEnv({
-      PORT: '3000',
+      PORT: '3001',
       NODE_ENV: 'development',
       TEST_MODE: 'true'
     });
 
-    expect(env.PORT).toBe(3000);
+    expect(env.PORT).toBe(3001);
     expect(env.TEST_MODE).toBe(true);
     expect(env.OPENAI_REALTIME_MODEL).toBe('gpt-realtime-2.1');
   });
